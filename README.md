@@ -115,27 +115,20 @@ agentops_supervisor/
 
 # ⚙️ Installation
 
-### **1️⃣ Clone the Repository**
-
-```bash
-git clone https://github.com/your-username/agentops-supervisor.git
-cd agentops-supervisor
-```
-
-### **2️⃣ Create Virtual Environment**
+### ** Create Virtual Environment**
 
 ```bash
 python -m venv venv
 venv\Scripts\activate   # Windows
 ```
 
-### **3️⃣ Install Dependencies**
+### ** Install Dependencies**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### **4️⃣ Add your `.env` file**
+### ** Add your `.env` file**
 
 ```
 GEMINI_API_KEY=your_api_key_here
@@ -237,5 +230,6 @@ Stores patterns like:
 ```
 
 ---
+
 
 
